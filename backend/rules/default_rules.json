@@ -1,0 +1,27 @@
+{
+  "expiry_rules": {
+    "critical_days": 30,
+    "warning_days": 60,
+    "upcoming_days": 90
+  },
+  "stock_rules": {
+    "enable_low_stock_alert": true,
+    "enable_out_of_stock_alert": true,
+    "enable_restock_reminder": true
+  },
+  "supplier_rules": {
+    "enable_delay_alert": true,
+    "critical_delay_days": 7
+  },
+  "recall_rules": {
+    "enable_recall_alert": true
+  },
+  "movement_rules": {
+    "enable_unusual_movement_alert": true,
+    "lookback_days": 30,
+    "min_history_days": 10,
+    "zscore_threshold": 3.0,
+    "min_units": 20,
+    "adjustment_units_threshold": 50
+  }
+}
